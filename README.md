@@ -229,28 +229,27 @@ GitHub: https://github.com/siddarth2103
 
 ---
 
+---
+
 # 📸 Project Screenshots
 
-## Dashboard
+<p align="center">
+  <img src="images/img1.png" width="900"/>
+</p>
 
-![Dashboard](images/img1.png)
+<p align="center">
+  <img src="images/img2.png" width="900"/>
+</p>
+
+<p align="center">
+  <img src="images/img3.png" width="900"/>
+</p>
+
+<p align="center">
+  <img src="images/img4.png" width="900"/>
+</p>
 
 ---
 
-## Prediction Result
-
-![Prediction](images/img2.png)
-
----
-
-## Customer Summary
-
-![Customer Summary](images/img3.png)
-
----
-
-## Feature Importance
-
-![Feature Importance](images/img4.png)
-
+⭐ If you found this project useful, consider giving it a star!
 ## ⭐ If you found this project useful, consider giving it a star!
